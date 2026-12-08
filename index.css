@@ -1,0 +1,857 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f2f2f2;
+}
+
+.top-bar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: #f2f2f2;
+  padding: 10px 4%;
+}
+
+.top-links {
+  display: flex;
+  gap: 40px;
+  list-style: none;
+}
+
+.top-links a {
+  text-decoration: none;
+  color: #444;
+  font-size: 10px;
+}
+
+.top-links a:hover {
+  color: #f58220;
+}
+
+.top-links .help {
+  color: #f58220;
+}
+
+.country-btn {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: none;
+  border: none;
+  font-size: 12px;
+  color: #444;
+  cursor: pointer;
+}
+
+.flag {
+  width: 18px;
+  height: auto;
+}
+
+.main-header {
+  display: flex;
+  align-items: stretch;
+  background: #fff;
+  padding-left: 2%;
+  min-height: 55px;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  margin-right: 30px;
+}
+
+.logo img {
+  height: 30px;
+  width: auto;
+}
+
+.main-nav {
+  display: flex;
+  flex: 1;
+}
+
+.main-links {
+  display: flex;
+  list-style: none;
+}
+
+.main-links li {
+  display: flex;
+}
+
+.main-links a {
+  display: flex;
+  align-items: center;
+  padding: 0 19px;
+  text-decoration: none;
+  color: #222;
+  font-size: 14px;
+  border-bottom: 4px solid transparent;
+}
+
+.main-links a:hover{
+  border-bottom-color: #f58220;
+}
+
+.main-links a.active{
+  border-bottom-color: #f58220;
+}
+
+.search {
+  display: flex;
+  align-items: center;
+  background: #f2f2f2;
+  padding: 0 20px;
+  width: 280px;
+}
+
+.search input {
+  flex: 1;
+  border: none;
+  background: none;
+  font-size: 14px;
+  outline: none;
+  min-width: 0;
+}
+
+.search button {
+  background: none;
+  border: none;
+  cursor: pointer;
+}
+
+.icon {
+  width: 20px;
+  height: 20px;
+}
+
+.icon--white {
+  filter: brightness(0) invert(1);
+}
+
+.internet-banking {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  background: #f58220;
+  color: #fff;
+  text-decoration: none;
+  padding: 0 26px;
+  font-size: 16px;
+}
+
+.internet-banking:hover {
+  background: #d96d10;
+}
+
+.hero {
+  position: relative;
+  min-height: 700px;
+  overflow: hidden;
+  display: flex;
+  align-items: center;
+  color: #fff;
+}
+
+.hero-img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: right center;
+  z-index: 0;
+}
+
+.hero-stripe {
+  position: absolute;
+  top: -40px;
+  left: 40px;
+  width: 8px;
+  height: 200px;
+  background: #f58220;
+  transform: rotate(35deg);
+  z-index: 1;
+}
+
+.hero-content {
+  position: relative;
+  z-index: 2;
+  max-width: 800px;
+  padding: 0 4% 0 10%;
+}
+
+.hero h1 {
+  font-size: 56px;
+  line-height: 1.1;
+  font-weight: 700;
+}
+
+.hero-highlight {
+  display: block;
+  color: #f58220;
+  font-weight: 400;
+}
+
+.hero p {
+  margin: 24px 0;
+  font-size: 18px;
+  line-height: 1.7;
+  max-width: 650px;
+}
+
+.hero-btn {
+  display: inline-block;
+  background: #f58220;
+  color: #fff;
+  text-decoration: none;
+  padding: 14px 18px;
+  font-size: 18px;
+}
+
+.hero-btn:hover {
+  background: #d96d10;
+}
+
+.hero-dots {
+  position: absolute;
+  bottom: 90px;
+  /* bottom: 0; */
+  left: 10%;
+  display: flex;
+  gap: 13px;
+  z-index: 2;
+}
+
+.dot,
+.dot-active {
+  width: 38px;
+  height: 5px;
+  background: #fff;
+}
+
+.dot-active {
+  background: #f58220;
+}
+
+.scroll-top {
+  position: fixed;
+  right: 40px;
+  bottom: 110px;
+  width: 46px;
+  height: 46px;
+  background: #fff;
+  color: #f58220;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-decoration: none;
+  font-size: 26px;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.25);
+  z-index: 10;
+}
+
+.chat-btn {
+  position: fixed;
+  right: 30px;
+  bottom: 25px;
+  background: #f58220;
+  color: #fff;
+  text-decoration: none;
+  padding: 18px 24px;
+  border-radius: 30px;
+  font-size: 18px;
+  z-index: 10;
+}
+
+.services {
+  position: relative;
+  z-index: 3;
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  margin: -50px 5% 0 5%;
+}
+
+.service {
+  display: block;
+  background: #a4c520;
+  color: #111;
+  text-decoration: none;
+  padding: 20px 20px 20px 40px;
+}
+
+.service + .service {
+  border-left: 1px solid rgba(255, 255, 255, 0.4);
+}
+
+.service:hover {
+  box-shadow: inset 0 -6px 0 #fff;
+}
+
+/* .service-last {
+  clip-path: polygon(0 0, 100% 0, 91% 100%, 0 100%);
+} */
+
+.service-icon {
+  width: 45px;
+  height: 45px;
+  display: block;
+  margin-bottom: 16px;
+}
+
+.service h2 {
+  font-size: 22px;
+  font-weight: 700;
+  margin-bottom: 8px;
+}
+
+.service p {
+  font-size: 17px;
+  line-height: 1.9;
+}
+
+.ways {
+  padding: 50px 5% 60px;
+  text-align: center;
+}
+
+.ways-title {
+  font-size: 40px;
+  font-weight: 300;
+}
+
+.ways-title strong {
+  font-weight: 700;
+}
+
+.ways-text {
+  max-width: 900px;
+  margin: 16px auto 50px;
+  font-size: 18px;
+  line-height: 1.8;
+}
+
+.carousel {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.carousel-btn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 10px;
+}
+
+.arrow {
+  display: block;
+  width: 24px;
+  height: 24px;
+}
+
+.carousel-list {
+  flex: 1;
+  display: flex;
+  justify-content: space-around;
+  list-style: none;
+}
+
+.way {
+  flex: 1;
+}
+
+.way a {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 14px;
+  text-decoration: none;
+  color: #222;
+  font-size: 16px;
+  line-height: 1.7;
+}
+
+.way a:hover span {
+  color: #f58220;
+}
+
+.way-icon {
+  width: 70px;
+  height: 70px;
+  object-fit: contain;
+}
+
+/* ---------- Payday Loan Calculator (desktop) ---------- */
+.loan {
+  background: #1e1e1e;
+  color: #fff;
+  padding: 70px 12.5% 60px;
+}
+
+.loan-title {
+  font-size: 52px;
+  font-weight: 700;
+  letter-spacing: -1px;
+}
+
+.loan-text {
+  max-width: 760px;
+  margin: 18px 0 50px;
+  font-size: 18px;
+  line-height: 1.8;
+  color: #cfcfcf;
+}
+
+.loan-cards {
+  display: flex;
+  gap: 30px;
+}
+
+.loan-card {
+  flex: 1;
+  border-radius: 30px;
+  padding: 50px;
+}
+
+.loan-card-dark {
+  background: #262626;
+  display: flex;
+  flex-direction: column;
+}
+
+.loan-card-orange {
+  background: linear-gradient(135deg, #e07a22, #c4631f);
+  display: flex;
+  align-items: center;
+  gap: 40px;
+}
+
+/* Step heading: "01 ——— Enter your monthly salary" */
+.step {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  font-size: 18px;
+  font-weight: 500;
+  margin-bottom: 30px;
+}
+
+.step-num {
+  font-size: 15px;
+  font-weight: 700;
+  color: #f58220;
+}
+
+.step-num::after {
+  content: "";
+  display: inline-block;
+  width: 30px;
+  height: 1px;
+  background: #777;
+  margin-left: 14px;
+  vertical-align: middle;
+}
+
+.loan-card-orange .step-num {
+  color: #fff;
+}
+
+/* Salary input */
+.salary-box {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  background: #2d2d2d;
+  border: 2px solid #3d3d3d;
+  border-radius: 20px;
+  padding: 0 28px;
+  height: 95px;
+}
+
+.naira {
+  font-size: 32px;
+  font-weight: 700;
+  color: #f58220;
+}
+
+.salary-box input {
+  flex: 1;
+  min-width: 0;
+  background: none;
+  border: none;
+  outline: none;
+  color: #fff;
+  font-size: 40px;
+  font-family: inherit;
+}
+
+.salary-box input::placeholder {
+  color: #666;
+}
+
+.salary-box:focus-within {
+  border-color: #f58220;
+}
+
+.hint {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 18px 0 70px;
+  font-size: 16px;
+  color: #cfcfcf;
+}
+
+/* Calculate button */
+.calc-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 12px;
+  width: 100%;
+  height: 70px;
+  background: #ee7f28;
+  color: #fff;
+  border: none;
+  border-radius: 18px;
+  font-size: 20px;
+  font-weight: 700;
+  font-family: inherit;
+  cursor: pointer;
+}
+
+.calc-btn:hover {
+  background: #d96d10;
+}
+
+/* Three small items */
+.perks {
+  display: flex;
+  justify-content: space-between;
+  list-style: none;
+  margin-top: 30px;
+  font-size: 16px;
+  color: #cfcfcf;
+}
+
+.perks li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.small-icon {
+  width: 18px;
+  height: 18px;
+}
+
+/* 50% ring (drawn with CSS, no image) */
+.ring {
+  flex-shrink: 0;
+  width: 220px;
+  height: 220px;
+  border-radius: 50%;
+  background: conic-gradient(#fff 0 50%, rgba(255, 255, 255, 0.3) 50% 100%);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ring-inner {
+  width: 176px;
+  height: 176px;
+  border-radius: 50%;
+  background: #d9702a;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.ring-inner strong {
+  font-size: 46px;
+  line-height: 1;
+}
+
+.ring-inner span {
+  font-size: 15px;
+  margin-top: 6px;
+}
+
+/* Right side text */
+.amount {
+  font-size: 56px;
+  font-weight: 700;
+  letter-spacing: -2px;
+  margin-bottom: 10px;
+}
+
+.result-text {
+  font-size: 16px;
+  line-height: 1.6;
+  margin-bottom: 24px;
+}
+
+.loan-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  background: #222;
+  color: #fff;
+  text-decoration: none;
+  padding: 20px 30px;
+  border-radius: 16px;
+  font-size: 18px;
+  font-weight: 700;
+}
+
+.loan-btn:hover {
+  background: #000;
+}
+
+/* Terms */
+.terms {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-top: 60px;
+  font-size: 16px;
+  color: #cfcfcf;
+}
+
+
+@media (max-width: 1024px) {
+    .top-bar{
+        flex-direction: column;
+        align-items: flex-start;
+        gap: 10px;
+        padding: 10px 4%;
+    }
+
+    .top-links {
+        flex-wrap: wrap;
+        gap: 10px 20px;
+    } 
+
+    .top-links a{
+        font-size: 10px;
+    }
+
+    .country-btn {
+        font-size: 10px;
+    }
+
+    .main-header {
+      flex-wrap: wrap;
+      padding-left: 4%
+    }
+
+    .logo {
+      height: 66px;
+      margin-right: auto;
+    }
+
+    .search {
+      width: 160px;
+      height: 66px;
+    }
+
+    .internet-banking{
+      height: 50px;
+      padding: 0 14px;
+      font-size: 12px;
+    }
+
+    .main-nav {
+      order: 3;
+      width: 100%;
+      flex: none;
+      overflow-x: auto;
+      border-top: 1px solid #eee;
+    }
+
+    .main-links {
+      flex-wrap: nowrap;
+    }
+
+    .main-links a {
+      white-space: nowrap;
+      padding: 14px 16px;
+      font-size: 15px;
+    }
+
+    .hero {
+      min-height: 480px;
+    }
+
+    .hero-img {
+      object-position: 70% center;
+    }
+
+    .hero-content {
+      padding: 0 6%;
+    }
+
+    .hero h1 {
+      font-size: 36px;
+    }
+
+    .hero p {
+      font-size: 16px;
+      max-width: 100%;
+    }
+
+    .hero-btn {
+      font-size: 16px;
+    }
+
+    .hero-dots {
+      left: 6%;
+    }
+
+    .dot {
+      width: 24px;
+    }
+
+    .scroll-top {
+      right: 16px;
+      bottom: 90px;
+      width: 40px;
+      height: 40px;
+    }
+
+    .chat-btn {
+      right: 16px;
+      bottom: 16px;
+      padding: 14px 18px;
+      font-size: 16px;
+    }
+
+    .services {
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      margin: -60px 4% 0 4%;
+    }
+
+    .service {
+      padding: 20px;
+    }
+
+    .service + .service {
+      border-left: none;
+      border-top: 1px solid rgba(255, 255, 255, 0.4);
+    }
+
+    .service--last {
+      clip-path: none;
+    }
+
+    .service h2 {
+      font-size: 20px;
+    }
+
+    .service p {
+      font-size: 16px;
+      line-height: 1.6;
+    }
+
+
+    .ways {
+      padding: 30px 4% 40px;
+    }
+
+    .ways-title {
+      font-size: 28px;
+    }
+
+    .ways-text {
+      font-size: 16px;
+      margin-bottom: 30px;
+    }
+
+    .carousel {
+      gap: 6px;
+    }
+
+    .carousel-list {
+      justify-content: flex-start;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+    }
+
+    .way {
+      flex: 0 0 150px;
+      scroll-snap-align: start;
+    }
+
+      .loan {
+    padding: 40px 5%;
+  }
+
+  .loan-title {
+    font-size: 34px;
+  }
+
+  .loan-text {
+    font-size: 16px;
+    margin-bottom: 30px;
+  }
+
+  .loan-cards {
+    flex-direction: column;
+  }
+
+  .loan-card {
+    padding: 30px 24px;
+    border-radius: 24px;
+  }
+
+  .loan-card-orange {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .step {
+    font-size: 16px;
+  }
+
+  .salary-box {
+    height: 75px;
+  }
+
+  .salary-box input {
+    font-size: 30px;
+  }
+
+  .hint {
+    margin-bottom: 30px;
+  }
+
+  .perks {
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .ring {
+    width: 180px;
+    height: 180px;
+  }
+
+  .ring-inner {
+    width: 144px;
+    height: 144px;
+  }
+
+  .amount {
+    font-size: 44px;
+  }
+}
